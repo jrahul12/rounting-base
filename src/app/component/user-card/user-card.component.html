@@ -1,0 +1,40 @@
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-md-6 mb-3" *ngFor="let user of user">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">{{ user.name }}</h5>
+                    <p class="text-muted mb-1">@{{ user.username }}</p>
+
+                    <p class="mb-1">
+                        <strong>Email:</strong> {{ user.email }}
+                    </p>
+                    <p class="mb-1">
+                        <strong>Phone:</strong> {{ user.phone }}
+                    </p>
+                    <p class="mb-1">
+                        <strong>Website:</strong> {{ user.website }}
+                    </p>
+
+                    <hr />
+
+                    <h6>Address</h6>
+                    <p class="mb-1">
+                        {{ user.address.street }}, {{ user.address.suite }}
+                    </p>
+                    <p class="mb-1">
+                        {{ user.address.city }} - {{ user.address.zipcode }}
+                    </p>
+
+                    <hr />
+
+                    <h6>Company</h6>
+                    <p class="mb-1"><strong>{{ user.company.name }}</strong></p>
+                    <p class="small text-muted">
+                        "{{ user.company.catchPhrase }}"
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
